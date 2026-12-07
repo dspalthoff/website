@@ -217,6 +217,7 @@ strong { font-weight: 500; }
 .contact-portrait { margin: 0; width: 9.5rem; }
 .contact-portrait img { display: block; width: 100%; height: auto; border-radius: 2px; }
 @media (min-width: 40rem) { .contact .with-portrait { grid-template-columns: 12rem minmax(0, 1fr); gap: 3rem; align-items: start; } .contact-portrait { width: auto; } }
+@media (min-width: 52rem) { .contact .with-portrait { grid-template-columns: 16rem minmax(0, 1fr); gap: 3.5rem; } }
 /* Phones: headline beside the portrait, the rest below at full width */
 @media (max-width: 39.99rem) {
   .contact .with-portrait { grid-template-columns: 9.5rem minmax(0, 1fr); column-gap: 1.25rem; row-gap: 0; align-items: center; }
