@@ -112,6 +112,7 @@ a:focus-visible, .button:focus-visible { outline: 2px solid currentColor; outlin
 .home-about figure { margin: 0; }
 .home-about img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 2px; }
 .home-about h2 { margin-bottom: 1.25rem; max-width: none; font-size: clamp(1.5rem, 2.6vw, 2.25rem); }
+@media (max-width: 39.99rem) { .home-about h2 { font-size: 1.3125rem; margin-bottom: 1rem; } }
 .home-about p { font-size: 1.125rem; line-height: 1.65; }
 .more-link { font-weight: 400; color: var(--ink); }
 
