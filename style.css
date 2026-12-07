@@ -107,7 +107,7 @@ a:focus-visible, .button:focus-visible { outline: 2px solid currentColor; outlin
 /* Home: areas and about teaser */
 .home-areas { padding: clamp(3.5rem, 7vw, 6.5rem) 0 clamp(3rem, 6vw, 6rem); }
 .home-about { padding-bottom: clamp(3.5rem, 7vw, 6.5rem); }
-.home-about .wrap { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: 1.5rem; align-items: center; }
+.home-about .wrap { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); gap: 1.25rem; align-items: center; }
 @media (min-width: 40rem) { .home-about .wrap { grid-template-columns: 10rem minmax(0, 1fr); gap: 2.5rem; } }
 .home-about figure { margin: 0; }
 .home-about img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 2px; }
